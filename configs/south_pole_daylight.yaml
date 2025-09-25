@@ -1,0 +1,13 @@
+tile: {size_m: 500, cell_m: 3}
+frames: {global: IAU2015_ME}
+switch: {r_rms_m: 0.20, slope_deg: 8, hysteresis_frames: 2}
+iml: {backbone: vit_small, xattn_layers: 6, label_smoothing: 0.05}
+fusion: {w1_iml: 0.6, w2_edge: 0.3, w3_hor: 0.1, temperature_T: 1.0}
+pf: {N_nominal: 5000, N_max: 20000, ess_thresh: 0.5, yaw_von_mises_kappa: 50, yaw_cauchy_beta: 0.05}
+gate: {mass_main: 0.65, entropy_bits: 1.5, near_asset_mass: 0.8, near_asset_radius_m: 250}
+sweep: {headings: 12, step_deg: 30, reverse_m: 10}
+data:
+  synth_root: /workspace/data/synth
+  real_val_root: /workspace/data/real_val
+  orbital_root: /workspace/data/orbital
+  artifacts_root: /workspace/data/artifacts

@@ -1,0 +1,8 @@
+[project]
+name = "lunar-xview-localization"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy","scipy","opencv-python-headless","rasterio","pyproj","shapely",
+  "scikit-image","tqdm","pyyaml","einops","matplotlib","spiceypy","torch","torchvision"
+]
